@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "answer",
+    "citations",
+    "confidence"
+  ],
+  "used": [
+    "answer",
+    "citations"
+  ]
+}
